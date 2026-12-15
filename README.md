@@ -9,27 +9,27 @@ This project focuses on analyzing sales data using Microsoft Power BI to transfo
 - Monitor key performance indicators (KPIs).
 - Provide insights to support business decisions.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 - Microsoft Power BI
 - Data Visualization
 - Data Analysis
 
-## Dashboard Features
+## 📈 Dashboard Features
 - Sales performance overview.
 - Interactive charts and graphs.
 - Sales trends analysis.
 - Key performance indicators (KPIs).
 
-## Project Files
+## 📁 Project Files
 - `SalesData.pbix` – Power BI dashboard file.
 
-## How to Use
+## 🚀 How to Use
 1. Download the `.pbix` file.
 2. Open it using Microsoft Power BI Desktop.
 3. Explore the interactive dashboard.
 
-## Author
-jenan
+## 👩‍💻 Author
+Jenan
 
 ---
 
